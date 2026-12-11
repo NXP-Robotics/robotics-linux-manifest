@@ -17,7 +17,7 @@
 
   <remote name="nxp-robotics"  fetch="https://git@github.com/nxp-robotics/"/>
 
-  <project name="meta-nxp-robotics" remote="nxp-robotics" path="sources/meta-nxp-robotics" revision="refs/tags/robotics_0.8.0-rc1" upstream="robotics-0.8.0">
+  <project name="meta-nxp-robotics" remote="nxp-robotics" path="sources/meta-nxp-robotics" revision="refs/tags/robotics_0.8.0-rc2" upstream="robotics-0.8.0">
     <linkfile src="tools/imx-setup-release.sh" dest="imx-setup-release.sh"/>
   </project>
 
